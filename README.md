@@ -174,11 +174,9 @@ python <example_file>.py
   Use existing demos as templates for your own physical scenarios.
 
 ---
+## AI Usage
 
-## Contributing
-
-Contributions, issues, and feature requests are welcome!
-Feel free to open a pull request or an issue for suggestions, bug reports, or new demos.
+No AI was used in the entire main project (the idea, coding, etc.), except for the README.md. A secondary AI improved version of the project is exclusively at the "Improved Version" folder, and can be used when better performance and graphics are desired.
 
 ---
 
